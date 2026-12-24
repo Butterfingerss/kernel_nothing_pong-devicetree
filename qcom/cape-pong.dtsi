@@ -943,6 +943,8 @@
 	qcom,qmp = <&aoss_qmp>;
 	clocks = <&rpmhcc RPMH_RF_CLK3>;
 	clock-names = "rf_clk";
+	qcom,bt-vdd-ipa-2p2-supply = <&S3E>;
+	qcom,bt-vdd-ipa-2p2-config = <2200000 2200000 0 1>;
 };
 
 /* BT audio goes over SLIMbus to the WCN6855 like stock */
